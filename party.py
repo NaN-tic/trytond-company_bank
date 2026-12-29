@@ -74,6 +74,22 @@ class PartyBankAccountCompany(ModelSQL, CompanyBankAccountsMixin, CompanyValueMi
         table.drop_constraint(
             'company_party_uniq', table='party_party-company_company')
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.party:
+            parts.append(self.party.rec_name)
+        if self.company:
+            parts.append(self.company.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('party.rec_name', *clause[1:]),
+            ('company.rec_name', *clause[1:]),
+            ]
+
 
 class Party(CompanyBankAccountsMixin, CompanyMultiValueMixin, metaclass=PoolMeta):
     __name__ = 'party.party'
