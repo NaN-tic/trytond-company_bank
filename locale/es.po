@@ -58,3 +58,35 @@ msgstr "Cuenta bancaria de la empresa de cobro"
 msgctxt "model:party.party-bank.account-company,name:"
 msgid "Party Bank Account Company"
 msgstr "Cuentas bancarias del tercero"
+
+msgctxt "field:bank.account-party.party,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:bank.account-party.party,payable_bank_account:"
+msgid "Default Payable Bank Account"
+msgstr "Cuenta bancaria de pago por defecto"
+
+msgctxt "field:bank.account-party.party,receivable_bank_account:"
+msgid "Default Receivable Bank Account"
+msgstr "Cuenta bancaria de cobro por defecto"
+
+msgctxt "field:party.party-company.company,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.party-company.company,party:"
+msgid "Party"
+msgstr "Tercero"
+
+msgctxt "field:party.party-company.company,payable_bank_account:"
+msgid "Payable bank account"
+msgstr "Cuenta bancaria de pago"
+
+msgctxt "field:party.party-company.company,receivable_bank_account:"
+msgid "Receivable bank account"
+msgstr "Cuenta bancaria de cobro"
+
+msgctxt "model:party.party-bank.account-company,string:"
+msgid "Party - Bank Account - Company"
+msgstr "Cuentas bancarias del tercero"
