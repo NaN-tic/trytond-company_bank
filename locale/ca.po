@@ -58,3 +58,35 @@ msgstr "Compte bancari de l'empresa de cobrament"
 msgctxt "model:party.party-bank.account-company,name:"
 msgid "Party Bank Account Company"
 msgstr "Comptes bancaris del tercer"
+
+msgctxt "field:bank.account-party.party,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:bank.account-party.party,payable_bank_account:"
+msgid "Default Payable Bank Account"
+msgstr "Compte bancari de pagament per defecte"
+
+msgctxt "field:bank.account-party.party,receivable_bank_account:"
+msgid "Default Receivable Bank Account"
+msgstr "Compte bancari de cobrament per defecte"
+
+msgctxt "field:party.party-company.company,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.party-company.company,party:"
+msgid "Party"
+msgstr "Tercer"
+
+msgctxt "field:party.party-company.company,payable_bank_account:"
+msgid "Payable bank account"
+msgstr "Compte bancari de pagament"
+
+msgctxt "field:party.party-company.company,receivable_bank_account:"
+msgid "Receivable bank account"
+msgstr "Compte bancari de cobrament"
+
+msgctxt "model:party.party-bank.account-company,string:"
+msgid "Party - Bank Account - Company"
+msgstr "Comptes bancaris del tercer"
